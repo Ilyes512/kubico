@@ -4,7 +4,7 @@
     "prod": "NODE_ENV=production postcss src/tailwind.css -o ../dist/tailwind.css"
   },
   "devDependencies": {
-    "@fullhuman/postcss-purgecss": "^5.0.0",
+    "@fullhuman/postcss-purgecss": "^9.1.0",
     "cssnano": "^6.0.1",
     "postcss": "^8.4.20",
     "postcss-cli": "^10.1.0",
